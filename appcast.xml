@@ -3,13 +3,13 @@
     <channel>
         <title>chill.notch</title>
         <item>
-            <title>Version 1.1.12</title>
-            <pubDate>Fri, 25 Dec 2026 13:14:12 +0000</pubDate>
-            <sparkle:version>202612251841</sparkle:version>
-            <sparkle:shortVersionString>1.1.12</sparkle:shortVersionString>
+            <title>Version 1.1.13</title>
+            <pubDate>Fri, 25 Dec 2026 17:55:31 +0000</pubDate>
+            <sparkle:version>202612252322</sparkle:version>
+            <sparkle:shortVersionString>1.1.13</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://github.com/ketanthakurr/chill.notch-releases/releases/tag/v1.1.12</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/ketanthakurr/chill.notch-releases/releases/download/v1.1.12/chill.notch-1.1.12.dmg" length="5031079" type="application/octet-stream" sparkle:edSignature="cpnVY/IQ9wkvIgDVDRn5osd+OMwZoJdoJBo/jmQXF8SBcSRjczdU2Wdl5AXoYfk+TZ4HZAZePql1R5q61jSmCg=="/>
+            <sparkle:releaseNotesLink>https://github.com/ketanthakurr/chill.notch-releases/releases/tag/v1.1.13</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/ketanthakurr/chill.notch-releases/releases/download/v1.1.13/chill.notch-1.1.13.dmg" length="5030988" type="application/octet-stream" sparkle:edSignature="I3KS+aUFp4s59r7amQCZKr9fBGjCIclQphEP+E1I6F4joUS78EPXUe6PDmVUMDlqq2u7Z6xVcLnYMIvqn/6CDA=="/>
         </item>
     </channel>
 </rss>
